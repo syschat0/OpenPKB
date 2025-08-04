@@ -1,0 +1,32 @@
+[
+  {
+    "title": "프로젝트 아이디어",
+    "content": "# 프로젝트 아이디어\n\n## AI 기반 노트 애플리케이션\n\n### 주요 기능\n- 마크다운 에디터\n- AI 채팅 연동\n- 자동 분류 및 태깅\n- 전문 검색\n\nThis is a **bold** text and *italic* text.\n\n```python\nprint('Hello, OpenPKB!')\n```",
+    "folder_path": "아이디어",
+    "tags": ["AI", "노트", "프로젝트"]
+  },
+  {
+    "title": "개발 로드맵",
+    "content": "# 개발 로드맵\n\n## Phase 1: 기본 기능\n- [ ] SQLite 데이터베이스 설정\n- [ ] FastAPI 백엔드 구현\n- [ ] Svelte 프론트엔드 구현\n\n## Phase 2: AI 통합\n- [ ] OpenAI API 연동\n- [ ] 채팅 사이드바 구현\n- [ ] 자동 분류 기능\n\n## Phase 3: 고급 기능\n- [ ] 검색 기능 개선\n- [ ] UI/UX 폴리싱",
+    "folder_path": "개발",
+    "tags": ["로드맵", "개발", "TODO"]
+  },
+  {
+    "title": "API 설계 문서",
+    "content": "# API 설계 문서\n\n## 문서 관리 API\n\n### GET /api/documents\n모든 문서 목록을 반환합니다.\n\n### POST /api/documents\n새로운 문서를 생성합니다.\n\n**Request Body:**\n```json\n{\n  \"title\": \"문서 제목\",\n  \"content\": \"문서 내용\",\n  \"folder_path\": \"폴더/경로\",\n  \"tags\": [\"태그1\", \"태그2\"]\n}\n```\n\n### AI 기능 API\n\n#### POST /api/llm/chat\nAI와 채팅을 진행합니다.",
+    "folder_path": "개발/문서",
+    "tags": ["API", "문서", "설계"]
+  },
+  {
+    "title": "학습 노트 - FastAPI",
+    "content": "# FastAPI 학습 노트\n\n## 특징\n- 빠른 성능\n- 자동 API 문서 생성\n- 타입 힌트 지원\n- async/await 지원\n\n## 기본 사용법\n\n```python\nfrom fastapi import FastAPI\n\napp = FastAPI()\n\n@app.get(\"/\")\nasync def root():\n    return {\"message\": \"Hello World\"}\n```\n\n## 주요 데코레이터\n- `@app.get()` - GET 요청\n- `@app.post()` - POST 요청\n- `@app.put()` - PUT 요청\n- `@app.delete()` - DELETE 요청",
+    "folder_path": "학습/백엔드",
+    "tags": ["FastAPI", "Python", "백엔드", "학습"]
+  },
+  {
+    "title": "회의록 - 2024.01.15",
+    "content": "# 프로젝트 킥오프 회의\n\n**일시:** 2024년 1월 15일\n**참석자:** 개발팀\n\n## 논의 사항\n\n### 1. 프로젝트 목표\n- 개인용 지식 베이스 구축\n- AI 기능 통합으로 차별화\n- 심플하고 세련된 디자인\n\n### 2. 기술 스택 결정\n- 백엔드: FastAPI + SQLite\n- 프론트엔드: Svelte + Tailwind CSS\n- AI: OpenAI API 또는 Claude API\n\n### 3. 다음 단계\n- 환경 설정 및 초기 구조 설계\n- 프로토타입 개발 시작\n\n## Action Items\n- [ ] 개발 환경 설정\n- [ ] 데이터베이스 스키마 설계\n- [ ] UI 목업 작성",
+    "folder_path": "회의록",
+    "tags": ["회의록", "킥오프", "프로젝트"]
+  }
+]
